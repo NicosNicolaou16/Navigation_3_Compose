@@ -48,12 +48,12 @@ This example demonstrates the following navigation paths:
 
 ## 🔧 Versioning
 
-*   **Navigation 3 Version:** **1.3.0**
+*   **Navigation 3 Version:** **1.2.2**
 *   **Target SDK:** **37**
 *   **Minimum SDK:** **29**
-*   **Kotlin Version:** **2.4.21**
-*   **AGP Version:** **9.4.1**
-*   **Gradle Version:** **9.8.2**
+*   **Kotlin Version:** **2.5.0**
+*   **AGP Version:** **9.5.3**
+*   **Gradle Version:** **9.9.4**
 
 ## 📚 References & Tutorials
 *   [YouTube Tutorial: Jetpack compose navigation - Transitions](https://youtu.be/6L6GfvlmKj8?si=QFvKUxKXNmpY2oY9)
