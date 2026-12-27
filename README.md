@@ -51,7 +51,7 @@ This example demonstrates the following navigation paths:
 *   **Navigation 3 Version:** **1.2.2**
 *   **Target SDK:** **37**
 *   **Minimum SDK:** **29**
-*   **Kotlin Version:** **2.4.21**
+*   **Kotlin Version:** **2.5.0**
 *   **AGP Version:** **9.4.1**
 *   **Gradle Version:** **9.8.2**
 
