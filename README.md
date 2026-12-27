@@ -52,7 +52,7 @@ This example demonstrates the following navigation paths:
 *   **Target SDK:** **37**
 *   **Minimum SDK:** **29**
 *   **Kotlin Version:** **2.5.0**
-*   **AGP Version:** **9.4.1**
+*   **AGP Version:** **9.5.3**
 *   **Gradle Version:** **9.8.2**
 
 ## 📚 References & Tutorials
