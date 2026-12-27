@@ -48,7 +48,7 @@ This example demonstrates the following navigation paths:
 
 ## 🔧 Versioning
 
-*   **Navigation 3 Version:** **1.3.0**
+*   **Navigation 3 Version:** **1.2.2**
 *   **Target SDK:** **37**
 *   **Minimum SDK:** **29**
 *   **Kotlin Version:** **2.4.21**
